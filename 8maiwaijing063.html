@@ -1,0 +1,46 @@
+<html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Changer - 68540063</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            transition: background-color 0.5s; 
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-green  { background-color: #28a745; color: white; }
+        .btn-orange { background-color: #fd7e14; color: white; }
+        .btn-purple { background-color: #6f42c1; color: white; }
+        .btn-clear  { background-color: #f8f9fa; color: #333; border: 1px solid #ccc; }
+    </style>
+</head>
+<body>
+
+    <h1>Cick เพื่อเปลี่ยนสีหน้า หน้าจ๊อ</h1>
+
+    <button class="btn-green"  onclick="changeColor('green')">เขียว</button>
+    <button class="btn-orange" onclick="changeColor('orange')">ส้ม</button>
+    <button class="btn-purple" onclick="changeColor('purple')">ม่วง</button>
+    <button class="btn-clear"  onclick="changeColor('white')">Clear</button>
+
+    <script>
+        function changeColor(colorName) {
+
+            document.body.style.backgroundColor = colorName;
+        }
+    </script>
+
+</body>
+</html>

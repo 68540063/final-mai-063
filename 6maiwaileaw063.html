@@ -1,0 +1,42 @@
+<html>
+<html>
+<head>
+    <title>ตารางสูตรคูณ 5-18</title>
+</head>
+<body>
+    <h3>โปรแกรมสูตรคูณ (แม่ 5 - 18)</h3>
+    
+    <input type="number" id="numInput" placeholder="ใส่ตัวเลขตรงนี้">
+    <button onclick="calculate()">แสดงผล</button>
+
+    <div id="result">
+        </div>
+
+    <script>
+        function calculate() {
+
+            let n = parseInt(document.getElementById('numInput').value);
+            let display = document.getElementById('result');
+
+            if (n < 5 || n > 18 || isNaN(n)) {
+                display.innerHTML = "<p style='color:red;'>กรุณาใส่เลขระหว่าง 5 ถึง 18 </p>";
+                return;
+            }
+
+            let resHTML = `<h4>ผลลัพธ์จาก For Loop (แม่ ${n})</h4>`;
+            for (let i = 5; i <= 18; i++) { 
+                resHTML += `${n} x ${i} = ${n * i}<br>`;
+            }
+
+            resHTML += `<h4>ผลลัพธ์จาก While Loop (แม่ ${n})</h4>`;
+            let j = 2;
+            while (j <= 18) {
+                resHTML += `${n} x ${j} = ${n * j}<br>`;
+                j++;
+            }
+
+            display.innerHTML = resHTML;
+        }
+    </script>
+</body>
+</html>
